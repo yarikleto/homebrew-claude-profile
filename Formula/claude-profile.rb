@@ -1,8 +1,8 @@
 class ClaudeProfile < Formula
   desc "Switch between Claude Code configuration profiles"
   homepage "https://github.com/yarikleto/claude-profile"
-  url "https://github.com/yarikleto/claude-profile/archive/refs/tags/v2.0.10.tar.gz"
-  sha256 "16f935e3c4be3212234f9e0c6f13abae7cfb3f00881e44f4e3f9b25a98128c09"
+  url "https://github.com/yarikleto/claude-profile/archive/refs/tags/v2.0.11.tar.gz"
+  sha256 "947460d948a7df18958dd8ac4b9c90884062962fae9680af603a53a4d13d220f"
   license "MIT"
 
   depends_on "bash"
